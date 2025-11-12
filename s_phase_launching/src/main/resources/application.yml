@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: s-my-project-launching-phase
+  cloud:
+    discovery:
+      enabled: false
+  eureka:
+    client:
+      enabled: false
+  datasource:
+    url: jdbc:mysql://localhost:3306/test_db_mysql
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  jackson:
+    time-zone: UTC
+    date-format: yyyy-MM-dd
+server:
+  port: 8130
+  servlet:
+    context-path: /api/s-launching-phase
+springdoc:
+  swagger-ui:
+    path: /doc
